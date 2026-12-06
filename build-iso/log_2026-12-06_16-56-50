@@ -1,0 +1,13 @@
+2026-12-06 16:56:50.022936 +0000 > starting log
+2026-12-06 16:56:50.024703 +0000 build-iso: .[38;5;246m17:56:42 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-06 16:56:50.024718 +0000 build-iso: .[38;5;246m17:56:42 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-06 16:56:50.024728 +0000 build-iso: .[38;5;246m17:56:43 .[96m[qb.fetch.qubes-release] .[0mqubes-release: source already fetched. Updating..[0m
+2026-12-06 16:56:52.224824 +0000 build-iso: .[38;5;246m17:56:52 .[96m[qb.fetch.qubes-release.fetch] .[0mUsing executor qubes:disp9763..[0m
+2026-12-06 16:56:52.224897 +0000 build-iso: .[38;5;246m17:56:52 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp9763 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-qubes-release.git /builder/qubes-release /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 77EEEF6D0386962AEA8CF84A9B8273F80AC219E6'.[0m
+2026-12-06 16:57:01.550927 +0000 build-iso: .[38;5;246m17:56:58 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-06 16:57:01.550976 +0000 build-iso: .[38;5;246m17:56:58 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m---> Good tag 099b49132f04368716da9deb26bf6e5ba86128a6..[0m
+2026-12-06 16:57:01.551133 +0000 build-iso: .[38;5;246m17:56:58 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-06 16:57:01.551143 +0000 build-iso: .[38;5;246m17:56:58 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m--> Merging....[0m
+2026-12-06 16:57:02.727222 +0000 build-iso: .[38;5;246m17:56:59 .[96m[qb.fetch.qubes-release] .[0mLog file: /home/user/builder-iso-rdevel/logs/20261206T165510-qubes-release.log.[0m
+2026-12-06 16:57:02.740690 +0000 build-iso: .[38;5;246m17:56:59 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-06 16:57:02.740723 +0000 > closing log
