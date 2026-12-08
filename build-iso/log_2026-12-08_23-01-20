@@ -1,0 +1,13 @@
+2026-12-08 23:01:20.035608 +0000 > starting log
+2026-12-08 23:01:20.036018 +0000 build-iso: .[38;5;246m00:01:20 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-08 23:01:20.036076 +0000 build-iso: .[38;5;246m00:01:20 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-08 23:01:20.036099 +0000 build-iso: .[38;5;246m00:01:20 .[96m[qb.fetch.qubes-release] .[0mqubes-release: source already fetched. Updating..[0m
+2026-12-08 23:01:29.242814 +0000 build-iso: .[38;5;246m00:01:29 .[96m[qb.fetch.qubes-release.fetch] .[0mUsing executor qubes:disp5418..[0m
+2026-12-08 23:01:29.242884 +0000 build-iso: .[38;5;246m00:01:29 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp5418 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-qubes-release.git /builder/qubes-release /builder/keyring /builder/plugins/fetch/keys --git-branch release4.3 --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724'.[0m
+2026-12-08 23:01:32.389091 +0000 build-iso: .[38;5;246m00:01:32 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-08 23:01:32.389145 +0000 build-iso: .[38;5;246m00:01:32 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m---> Good tag ced59dc31f721c1509784fe504fc3ce14e83f4df..[0m
+2026-12-08 23:01:32.389159 +0000 build-iso: .[38;5;246m00:01:32 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-08 23:01:32.389179 +0000 build-iso: .[38;5;246m00:01:32 .[96m[qb.fetch.qubes-release.fetch] .[38;5;246m--> Merging....[0m
+2026-12-08 23:01:33.721872 +0000 build-iso: .[38;5;246m00:01:33 .[96m[qb.fetch.qubes-release] .[0mLog file: /home/user/builder-iso-r4.3/logs/20261208T230000-qubes-release.log.[0m
+2026-12-08 23:01:33.734005 +0000 build-iso: .[38;5;246m00:01:33 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-08 23:01:33.734029 +0000 > closing log
